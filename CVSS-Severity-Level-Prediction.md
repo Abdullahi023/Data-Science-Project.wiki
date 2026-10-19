@@ -1,6 +1,6 @@
 #** Project title: Cybersecurity Vulnerability Severity Prediction Using Graph Machine **Learning
 Team Info: Chesda Saroth, Tabitha Ondieki, Abdullahi Oyeniyi
-Project repo: 
+Project repo: https://github.com/Abdullahi023/Data-Science-Project.git
 Project Description: The goal of this project is to develop marchine learning model that predict the severity of cybersecurity vulnearability using the Unified Cybersecurity Knowledge Graph (UCKG). The UCKG contains cybersecurity information, including Common Vulnerabilities and Exposures (CVE), Common Weakness Enumeration (CWE), Common Attack Pattern Enumeration and Classification (CAPEC), MITRE ATT&CK techniques, and mitigation strategies. By analyzing vulnerability characteristics and relationships within the knowledge graph, we aim to classify vulnerabilities into four severity levels: Low, Medium, High, and Critical, based on the Common Vulnerability Scoring System (CVSS).
 We will compare traditional machine learning algorithms with graph-based approaches to determine whether knowledge graph relationships can improve vulnerability severity prediction. The project aims to support cybersecurity professionals in identifying and prioritizing potentially dangerous vulnerabilities.
 
